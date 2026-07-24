@@ -23,7 +23,7 @@ gem "jbuilder"
 # Byebug gem
 gem "byebug"
 # Gem for user
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.22"
 # Cloudinary for production
 gem "cloudinary"
 
